@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#fbfaff">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="LUMI">
+
+    <link rel="manifest" href="manifest.json">
+
+    <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+
+    <link rel="apple-touch-icon" href="icons/icon-192.png">
+    <meta name="description"
+        content="LUMI — A safe space to understand bullying, discover your rights, and build a kinder world.">
+    <meta name="author" content="Lujain Tarawa">
+
+    <title>LUMI — Choose Kindness</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&family=Tajawal:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <a class="skip-link" href="#mainContent" data-i18n="skipLink">Skip to content</a>
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <header class="site-header" id="siteHeader">
+        <nav class="navbar container" aria-label="Main navigation">
+
+            <a href="#home" class="brand" aria-label="LUMI homepage">
+                <span class="brand-icon">L</span>
+                <span class="brand-name">LUMI<span class="brand-dot">.</span></span>
+            </a>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active" data-i18n="navHome">Home</a>
+                <a href="#about" class="nav-link" data-i18n="navAbout">About</a>
+                <a href="#learn" class="nav-link" data-i18n="navLearn">Learn</a>
+                <a href="#quiz" class="nav-link" data-i18n="navQuiz">Take the quiz</a>
+                <a href="#support" class="nav-link" data-i18n="navSupport">Get support</a>
+            </div>
+
+            <div class="nav-actions">
+                <button class="language-button" id="languageButton" type="button" aria-label="Switch language">
+                    العربية
+                </button>
+                <a href="#support" class="nav-cta" data-i18n="navCta">Find support</a>
+            </div>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false"
+                aria-controls="navLinks">
+                <span></span><span></span><span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main id="mainContent">
+
+        <!-- HERO -->
+        <section class="hero-section" id="home">
+            <div class="hero-glow hero-glow-one"></div>
+            <div class="hero-glow hero-glow-two"></div>
+
+            <div class="container hero-grid">
+                <div class="hero-content" data-reveal>
+                    <span class="eyebrow">
+                        <span class="eyebrow-dot"></span>
+                        <span data-i18n="heroEyebrow">A kinder world starts here</span>
+                    </span>
+
+                    <h1 data-i18n="heroTitle">
+                        Every voice<br>deserves to <span class="gradient-text">shine.</span>
+                    </h1>
+
+                    <p class="hero-description" data-i18n="heroDescription">
+                        A safe space to understand bullying, discover your rights, and learn how small acts of kindness
+                        can make a big difference.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#learn" class="button button-primary">
+                            <span data-i18n="heroPrimary">Explore LUMI</span>
+                            <span class="button-arrow">↗</span>
+                        </a>
+                        <a href="#about" class="button button-secondary" data-i18n="heroSecondary">
+                            Discover our mission
+                        </a>
+                    </div>
+
+                    <div class="hero-note">
+                        <span class="note-icon">✦</span>
+                        <span data-i18n="heroNote">You deserve respect. Always.</span>
+                    </div>
+                </div>
+
+                <div class="hero-art" aria-label="LUMI kindness illustration" data-reveal>
+                    <div class="art-orbit orbit-one"></div>
+                    <div class="art-orbit orbit-two"></div>
+
+                    <div class="floating-star star-one">✦</div>
+                    <div class="floating-star star-two">✧</div>
+                    <div class="floating-star star-three">✦</div>
+
+                    <div class="art-card">
+                        <div class="art-card-top">
+                            <span class="art-label" data-i18n="artLabel">A little reminder</span>
+                            <span class="art-sparkle">✧</span>
+                        </div>
+
+                        <div class="sun-illustration">
+                            <div class="sun-core"><span>☺</span></div>
+                        </div>
+
+                        <h2 data-i18n="artTitle">Kindness is powerful.</h2>
+                        <p data-i18n="artDescription">Be the reason someone feels seen, heard, and valued.</p>
+
+                        <div class="art-card-bottom">
+                            <span class="art-line"></span>
+                            <span class="art-bottom-text">LUMI · 01</span>
+                        </div>
+                    </div>
+
+                    <div class="floating-pill pill-top">
+                        <span>✦</span><span data-i18n="pillOne">Respect</span>
+                    </div>
+                    <div class="floating-pill pill-bottom">
+                        <span>♡</span><span data-i18n="pillTwo">Belonging</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-bottom container">
+                <span data-i18n="scrollText">SCROLL TO EXPLORE</span>
+                <span class="scroll-line"></span>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section about-section" id="about">
+            <div class="container">
+                <div class="section-heading centered" data-reveal>
+                    <span class="section-kicker" data-i18n="aboutKicker">WHY LUMI EXISTS</span>
+                    <h2 data-i18n="aboutTitle">
+                        A brighter space<br>begins with <span class="gradient-text">understanding.</span>
+                    </h2>
+                    <p data-i18n="aboutDescription">
+                        Bullying is more than an unkind moment. It can affect how people feel, learn, and connect with
+                        others. LUMI is here to help people recognise it and understand what they can do.
+                    </p>
+                </div>
+
+                <div class="mission-grid">
+                    <article class="mission-card mission-card-large" data-reveal>
+                        <div class="mission-icon lavender-icon">✧</div>
+                        <span class="card-number">01 / OUR PURPOSE</span>
+                        <h3 data-i18n="missionOneTitle">Awareness before everything.</h3>
+                        <p data-i18n="missionOneText">Helping young people recognise bullying and understand the
+                            difference between conflict, teasing, and repeated harmful behaviour.</p>
+                    </article>
+
+                    <article class="mission-card" data-reveal>
+                        <div class="mission-icon peach-icon">♡</div>
+                        <span class="card-number">02 / OUR VALUES</span>
+                        <h3 data-i18n="missionTwoTitle">Everyone deserves respect.</h3>
+                        <p data-i18n="missionTwoText">Encouraging empathy, inclusion, and a culture where every person
+                            feels that they belong.</p>
+                    </article>
+
+                    <article class="mission-card" data-reveal>
+                        <div class="mission-icon blue-icon">✦</div>
+                        <span class="card-number">03 / OUR PROMISE</span>
+                        <h3 data-i18n="missionThreeTitle">You are not alone.</h3>
+                        <p data-i18n="missionThreeText">Sharing practical steps and encouraging people to reach out to
+                            trusted adults when they need help.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- LEARN -->
+        <section class="section learn-section" id="learn">
+            <div class="container">
+                <div class="section-heading" data-reveal>
+                    <span class="section-kicker" data-i18n="learnKicker">THE KNOWLEDGE CORNER</span>
+                    <h2 data-i18n="learnTitle">
+                        Learn. Understand.<br><span class="gradient-text">Make a difference.</span>
+                    </h2>
+                    <p data-i18n="learnDescription">Explore the different forms of bullying and learn how to respond
+                        with confidence and care.</p>
+                </div>
+
+                <div class="learn-grid">
+                    <article class="learn-card" data-reveal>
+                        <div class="learn-card-top">
+                            <span class="learn-icon">🏫</span>
+                            <span class="learn-index">01</span>
+                        </div>
+                        <span class="learn-category" data-i18n="schoolCategory">AT SCHOOL</span>
+                        <h3 data-i18n="schoolTitle">Bullying at school</h3>
+                        <p data-i18n="schoolText">Understand exclusion, hurtful behaviour, and what a safe learning
+                            environment should look like.</p>
+                        <a href="#support" class="text-link">
+                            <span data-i18n="learnMore">Learn what you can do</span><span>↗</span>
+                        </a>
+                    </article>
+
+                    <article class="learn-card featured-learn-card" data-reveal>
+                        <div class="learn-card-top">
+                            <span class="learn-icon">💻</span>
+                            <span class="learn-index">02</span>
+                        </div>
+                        <span class="learn-category" data-i18n="onlineCategory">ONLINE</span>
+                        <h3 data-i18n="onlineTitle">Cyberbullying</h3>
+                        <p data-i18n="onlineText">Learn about online harassment, harmful messages, privacy, and
+                            responsible digital behaviour.</p>
+                        <a href="#support" class="text-link">
+                            <span data-i18n="learnMore">Learn what you can do</span><span>↗</span>
+                        </a>
+                    </article>
+
+                    <article class="learn-card" data-reveal>
+                        <div class="learn-card-top">
+                            <span class="learn-icon">🤝</span>
+                            <span class="learn-index">03</span>
+                        </div>
+                        <span class="learn-category" data-i18n="everydayCategory">EVERYDAY LIFE</span>
+                        <h3 data-i18n="everydayTitle">Respect & inclusion</h3>
+                        <p data-i18n="everydayText">Discover how to support others, set boundaries, and create more
+                            welcoming communities.</p>
+                        <a href="#support" class="text-link">
+                            <span data-i18n="learnMore">Learn what you can do</span><span>↗</span>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- REMINDER -->
+        <section class="reminder-section">
+            <div class="container reminder-container" data-reveal>
+                <div class="reminder-symbol">“</div>
+                <p data-i18n="reminderQuote">The way we treat others can become a part of their story. Make sure it is a
+                    kind part.</p>
+                <span data-i18n="reminderCaption">A LUMI REMINDER</span>
+            </div>
+        </section>
+
+        <!-- QUIZ -->
+        <section class="section quiz-section" id="quiz">
+            <div class="container quiz-layout">
+                <div class="quiz-intro" data-reveal>
+                    <span class="section-kicker" data-i18n="quizKicker">A MOMENT TO REFLECT</span>
+                    <h2 data-i18n="quizTitle">What would<br><span class="gradient-text">you do?</span></h2>
+                    <p data-i18n="quizDescription">Test your understanding with a short interactive quiz. There are no
+                        grades here — just a chance to learn.</p>
+                    <div class="quiz-small-note">
+                        <span>✦</span><span data-i18n="quizNote">3 questions · A little knowledge goes a long way</span>
+                    </div>
+                </div>
+
+                <div class="quiz-box" id="quizBox" data-reveal>
+                    <div class="quiz-topline">
+                        <span data-i18n="quizLabel">LUMI QUICK QUIZ</span>
+                        <span id="questionCounter">01 / 03</span>
+                    </div>
+
+                    <div class="progress-track">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+
+                    <div id="quizContent">
+                        <h3 class="quiz-question" id="questionText"></h3>
+                        <div class="answer-options" id="answerOptions"></div>
+                        <p class="quiz-feedback" id="quizFeedback" aria-live="polite"></p>
+                        <button class="button button-primary quiz-next" id="nextButton" type="button" disabled>
+                            <span data-i18n="nextButton">Next question</span><span>→</span>
+                        </button>
+                    </div>
+
+                    <div class="quiz-results hidden" id="quizResults" aria-live="polite">
+                        <div class="result-icon">✧</div>
+                        <h3 id="resultTitle">Well done!</h3>
+                        <p id="resultText"></p>
+                        <div class="result-score" id="resultScore"></div>
+                        <button class="button button-primary" id="restartButton" type="button">
+                            <span data-i18n="restartButton">Try again</span><span>↻</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SUPPORT -->
+        <section class="section support-section" id="support">
+            <div class="container">
+                <div class="section-heading centered" data-reveal>
+                    <span class="section-kicker" data-i18n="supportKicker">YOU DESERVE SUPPORT</span>
+                    <h2 data-i18n="supportTitle">If something is wrong,<br><span class="gradient-text">you can speak
+                            up.</span></h2>
+                    <p data-i18n="supportDescription">Asking for help is a positive step. You do not have to handle
+                        bullying on your own.</p>
+                </div>
+
+                <div class="support-grid">
+                    <article class="support-card" data-reveal>
+                        <div class="support-number">01</div>
+                        <div class="support-icon">💬</div>
+                        <h3 data-i18n="supportOneTitle">Talk to someone you trust</h3>
+                        <p data-i18n="supportOneText">Reach out to a parent, teacher, school counsellor, or another
+                            trusted adult. Tell them what happened and how it made you feel.</p>
+                    </article>
+
+                    <article class="support-card" data-reveal>
+                        <div class="support-number">02</div>
+                        <div class="support-icon">🛡️</div>
+                        <h3 data-i18n="supportTwoTitle">Protect your space online</h3>
+                        <p data-i18n="supportTwoText">Use the block and report tools on platforms when needed. Keep
+                            relevant messages or screenshots if it is safe to do so.</p>
+                    </article>
+
+                    <article class="support-card" data-reveal>
+                        <div class="support-number">03</div>
+                        <div class="support-icon">🌱</div>
+                        <h3 data-i18n="supportThreeTitle">Remember your worth</h3>
+                        <p data-i18n="supportThreeText">Someone else's hurtful behaviour does not define you. You
+                            deserve to feel safe, respected, and included.</p>
+                    </article>
+                </div>
+
+                <div class="support-banner" data-reveal>
+                    <div>
+                        <span class="support-banner-kicker" data-i18n="bannerKicker">A NOTE FROM LUMI</span>
+                        <h3 data-i18n="bannerTitle">You deserve to be heard.</h3>
+                        <p data-i18n="bannerText">If you feel unsafe or someone is hurting you, tell a trusted adult who
+                            can help protect you.</p>
+                    </div>
+                    <div class="banner-decoration">♡</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FINAL CTA -->
+        <section class="final-section">
+            <div class="container final-content" data-reveal>
+                <span class="final-star">✦</span>
+                <h2 data-i18n="finalTitle">Be kind. Be brave.<br><span>Be the light.</span></h2>
+                <p data-i18n="finalDescription">A kinder world is built through the choices we make every day.</p>
+                <a href="#home" class="button final-button">
+                    <span data-i18n="backToTop">Back to the beginning</span><span>↑</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-main">
+            <div class="footer-brand-area">
+                <a href="#home" class="brand footer-brand">
+                    <span class="brand-icon">L</span>
+                    <span class="brand-name">LUMI<span class="brand-dot">.</span></span>
+                </a>
+                <p data-i18n="footerDescription">A little light for a kinder world.</p>
+            </div>
+
+            <div class="footer-links">
+                <span class="footer-heading" data-i18n="footerExplore">EXPLORE</span>
+                <a href="#about" data-i18n="navAbout">About</a>
+                <a href="#learn" data-i18n="navLearn">Learn</a>
+                <a href="#quiz" data-i18n="navQuiz">Take the quiz</a>
+                <a href="#support" data-i18n="navSupport">Get support</a>
+            </div>
+
+            <div class="footer-credit">
+                <span class="footer-heading" data-i18n="footerCreated">THE CREATOR</span>
+                <p>Founder &amp; Developer:</p>
+                <strong>Lujain Tarawa</strong>
+                <span class="credit-decoration">✦</span>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <span>© <span id="currentYear"></span> LUMI.</span>
+            <span data-i18n="footerRights">Made with purpose. Built on kindness.</span>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">
+        ↑
+    </button>
+    <script>
+        if ("serviceWorker" in navigator) {
+            window.addEventListener("load", () => {
+                navigator.serviceWorker.register("./sw.js")
+                    .then(registration => {
+                        console.log("LUMI is ready!", registration.scope);
+                    })
+                    .catch(error => {
+                        console.error("LUMI registration failed:", error);
+                    });
+            });
+        }
+    </script>
+</body>
+
+</html>
