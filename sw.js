@@ -1,7 +1,6 @@
-
-const CACHE_NAME = "lumi-cache-v1";
-
-const APP_FILES = [
+/* LUMI 3.0 — Progressive Web App service worker */
+const CACHE_NAME = "lumi-v3.0.0";
+const APP_SHELL = [
     "./",
     "./index.html",
     "./style.css",
@@ -11,50 +10,41 @@ const APP_FILES = [
     "./icons/icon-512.png"
 ];
 
-// Install
-self.addEventListener("install", event => {
+self.addEventListener("install", (event) => {
     event.waitUntil(
-        caches.open(CACHE_NAME).then(cache => {
-            return cache.addAll(APP_FILES);
-        })
+        caches.open(CACHE_NAME)
+            .then((cache) => cache.addAll(APP_SHELL))
+            .then(() => self.skipWaiting())
     );
-
-    self.skipWaiting();
 });
 
-// Activate
-self.addEventListener("activate", event => {
+self.addEventListener("activate", (event) => {
     event.waitUntil(
-        caches.keys().then(keys => {
-            return Promise.all(
+        caches.keys()
+            .then((keys) => Promise.all(
                 keys
-                    .filter(key => key !== CACHE_NAME)
-                    .map(key => caches.delete(key))
-            );
-        })
+                    .filter((key) => key.startsWith("lumi-") && key !== CACHE_NAME)
+                    .map((key) => caches.delete(key))
+            ))
+            .then(() => self.clients.claim())
     );
-
-    self.clients.claim();
 });
 
-// Fetch
-self.addEventListener("fetch", event => {
+self.addEventListener("fetch", (event) => {
     const request = event.request;
-
     if (request.method !== "GET") return;
 
     const url = new URL(request.url);
-
     if (url.origin !== self.location.origin) return;
 
     if (request.mode === "navigate") {
         event.respondWith(
             fetch(request)
-                .then(response => {
-                    const copy = response.clone();
-                    caches.open(CACHE_NAME).then(cache => {
-                        cache.put("./index.html", copy);
-                    });
+                .then((response) => {
+                    if (response && response.ok) {
+                        const copy = response.clone();
+                        caches.open(CACHE_NAME).then((cache) => cache.put("./index.html", copy));
+                    }
                     return response;
                 })
                 .catch(() => caches.match("./index.html"))
@@ -63,17 +53,14 @@ self.addEventListener("fetch", event => {
     }
 
     event.respondWith(
-        caches.match(request).then(cached => {
+        caches.match(request).then((cached) => {
             if (cached) return cached;
 
-            return fetch(request).then(response => {
-                if (response.ok) {
+            return fetch(request).then((response) => {
+                if (response && response.ok && response.type === "basic") {
                     const copy = response.clone();
-                    caches.open(CACHE_NAME).then(cache => {
-                        cache.put(request, copy);
-                    });
+                    caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
                 }
-
                 return response;
             });
         })

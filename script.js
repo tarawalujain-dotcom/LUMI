@@ -10,6 +10,43 @@
 const translations = {
 
     en: {
+
+        navGuide: "The guide",
+        guideKicker: "THE LUMI GUIDE",
+        guideTitle: 'Understand the pattern.<br><span class="gradient-text">Choose a safer next step.</span>',
+        guideIntro: "Clear information can make difficult situations easier to recognise and respond to. Explore the guide at your own pace.",
+        guideTypeOneLabel: "01 · VERBAL",
+        guideTypeOneTitle: "Hurtful words",
+        guideTypeOneText: "Repeated insults, mocking, threats, or comments intended to humiliate or intimidate someone.",
+        guideTypeTwoLabel: "02 · SOCIAL",
+        guideTypeTwoTitle: "Exclusion and rumours",
+        guideTypeTwoText: "Deliberately excluding someone, spreading rumours, or encouraging others to turn against them.",
+        guideTypeThreeLabel: "03 · PHYSICAL",
+        guideTypeThreeTitle: "Physical intimidation",
+        guideTypeThreeText: "Unwanted physical behaviour or damaging someone’s belongings. Safety comes first; seek adult help.",
+        guideTypeFourLabel: "04 · DIGITAL",
+        guideTypeFourTitle: "Cyberbullying",
+        guideTypeFourText: "Using messages, posts, images, group chats, or online spaces to repeatedly target or humiliate someone.",
+        guideDifferenceTitle: "Conflict and bullying are not always the same",
+        guideDifferenceText: "A disagreement can happen between people with similar power who see things differently. Bullying often involves repeated harmful behaviour and a real or perceived power imbalance. A single hurtful incident still matters and deserves attention, even if it is not a pattern of bullying.",
+        responseKicker: "A PRACTICAL NEXT STEP",
+        responseTitle: "You do not have to solve it all at once.",
+        responseIntro: "Start with safety, then bring in someone who can help. You deserve support without having to manage the situation alone.",
+        responseOneTitle: "Put safety first",
+        responseOneText: "If you feel unsafe, move toward a safer place and a trusted adult. Do not confront someone if that could put you at risk.",
+        responseTwoTitle: "Tell someone you trust",
+        responseTwoText: "A parent, teacher, school counsellor, or another trusted adult can help you decide what to do next. You can ask them to listen first.",
+        responseThreeTitle: "Use online safety tools",
+        responseThreeText: "For online harm, consider saving relevant evidence if safe, blocking the account, reporting the content, and reviewing your privacy settings with a trusted adult.",
+        scenarioKicker: "THINK IT THROUGH",
+        scenarioTitle: "Every situation has a safer next step.",
+        scenarioIntro: "Open a scenario to explore a possible response. These are learning examples, not a substitute for help from a trusted adult.",
+        scenarioOneQuestion: "A group chat keeps making hurtful comments about one student. What could you do?",
+        scenarioOneAnswer: "Do not add to the comments or forward them. If it is safe, support the student privately, save relevant evidence, use the platform’s report tools, and tell a trusted adult.",
+        scenarioTwoQuestion: "You see someone being left out again and again. What is one supportive action?",
+        scenarioTwoAnswer: "If it feels safe, invite them to join you or check in privately. You can also tell a trusted adult what you have noticed instead of trying to handle it alone.",
+        scenarioThreeQuestion: "Someone tells you they are being bullied. How can you respond?",
+        scenarioThreeAnswer: "Listen calmly, take them seriously, and avoid blaming them. Ask what support they would like and help them reach a trusted adult. Do not promise to keep a safety concern secret.",
         pageTitle: "LUMI — Choose Kindness",
         skipLink: "Skip to content",
 
@@ -111,6 +148,43 @@ const translations = {
     },
 
     ar: {
+
+        navGuide: "الدليل",
+        guideKicker: "دليل LUMI",
+        guideTitle: 'افهم ما يحدث.<br><span class="gradient-text">واختر خطوة أكثر أمانًا.</span>',
+        guideIntro: "المعرفة الواضحة تساعدنا على فهم المواقف الصعبة والتعامل معها. استكشف هذا الدليل بالوتيرة التي تناسبك.",
+        guideTypeOneLabel: "٠١ · لفظي",
+        guideTypeOneTitle: "الكلمات المؤذية",
+        guideTypeOneText: "الإهانات أو السخرية أو التهديدات أو التعليقات المتكررة التي تهدف إلى الإذلال أو التخويف.",
+        guideTypeTwoLabel: "٠٢ · اجتماعي",
+        guideTypeTwoTitle: "الإقصاء ونشر الشائعات",
+        guideTypeTwoText: "استبعاد شخص عمدًا أو نشر الشائعات عنه أو تحريض الآخرين على الابتعاد عنه.",
+        guideTypeThreeLabel: "٠٣ · جسدي",
+        guideTypeThreeTitle: "الترهيب الجسدي",
+        guideTypeThreeText: "التصرفات الجسدية غير المرغوبة أو إتلاف ممتلكات شخص آخر. الأمان أولًا؛ اطلب مساعدة شخص بالغ.",
+        guideTypeFourLabel: "٠٤ · رقمي",
+        guideTypeFourTitle: "التنمّر الإلكتروني",
+        guideTypeFourText: "استخدام الرسائل أو المنشورات أو الصور أو المجموعات أو المساحات الرقمية لاستهداف شخص أو إذلاله بشكل متكرر.",
+        guideDifferenceTitle: "الخلاف والتنمّر ليسا الشيء نفسه دائمًا",
+        guideDifferenceText: "قد يحدث خلاف بين أشخاص يمتلكون قدرًا متقاربًا من القوة وتختلف وجهات نظرهم. أما التنمّر فعادةً ما يتضمن سلوكًا مؤذيًا متكررًا واختلالًا حقيقيًا أو محسوسًا في توازن القوة. ومع ذلك، فإن الحادثة المؤذية الواحدة مهمة وتستحق الاهتمام، حتى إن لم تكن نمطًا من التنمّر.",
+        responseKicker: "خطوة عملية تالية",
+        responseTitle: "ليس عليك حل كل شيء دفعة واحدة.",
+        responseIntro: "ابدأ بالأمان، ثم استعِن بشخص يستطيع مساعدتك. أنت تستحق الدعم، ولست مضطرًا إلى التعامل مع الموقف وحدك.",
+        responseOneTitle: "اجعل سلامتك أولًا",
+        responseOneText: "إذا لم تشعر بالأمان، فتوجّه إلى مكان أكثر أمانًا وإلى شخص بالغ تثق به. لا تواجه أحدًا إذا كان ذلك قد يعرّضك للخطر.",
+        responseTwoTitle: "أخبر شخصًا تثق به",
+        responseTwoText: "يمكن لأحد والديك أو معلمك أو المرشد المدرسي أو شخص بالغ موثوق مساعدتك في تحديد الخطوة التالية. يمكنك أن تطلب منه الاستماع إليك أولًا.",
+        responseThreeTitle: "استخدم أدوات الأمان الرقمي",
+        responseThreeText: "عند التعرّض للأذى عبر الإنترنت، فكّر في حفظ الأدلة ذات الصلة إذا كان ذلك آمنًا، وحظر الحساب، والإبلاغ عن المحتوى، ومراجعة إعدادات الخصوصية مع شخص بالغ تثق به.",
+        scenarioKicker: "فكّر في الموقف",
+        scenarioTitle: "لكل موقف خطوة تالية أكثر أمانًا.",
+        scenarioIntro: "افتح أحد المواقف لاستكشاف استجابة ممكنة. هذه أمثلة تعليمية وليست بديلًا عن مساعدة شخص بالغ موثوق.",
+        scenarioOneQuestion: "تتكرر التعليقات المؤذية عن أحد الطلاب في مجموعة دردشة. ماذا يمكنك أن تفعل؟",
+        scenarioOneAnswer: "لا تشارك في التعليقات ولا تعِد إرسالها. إذا كان ذلك آمنًا، فساند الطالب على انفراد، واحتفظ بالأدلة المناسبة، واستخدم أدوات الإبلاغ في المنصة، وأخبر شخصًا بالغًا تثق به.",
+        scenarioTwoQuestion: "تلاحظ أن شخصًا يُستبعد من المجموعة مرارًا. ما التصرف الداعم الذي يمكنك القيام به؟",
+        scenarioTwoAnswer: "إذا كان ذلك آمنًا، ادعه للانضمام إليك أو اطمئن عليه على انفراد. ويمكنك أيضًا إخبار شخص بالغ موثوق بما لاحظته بدلًا من محاولة التعامل مع الأمر وحدك.",
+        scenarioThreeQuestion: "أخبرك شخص بأنه يتعرض للتنمّر. كيف يمكنك الاستجابة؟",
+        scenarioThreeAnswer: "استمع إليه بهدوء وخذ كلامه بجدية، وتجنب لومه. اسأله عن نوع الدعم الذي يحتاجه وساعده في الوصول إلى شخص بالغ موثوق. لا تعده بإخفاء أمر يتعلق بسلامته.",
         pageTitle: "LUMI — عالم أكثر لطفًا",
         skipLink: "انتقل إلى المحتوى",
 
@@ -320,6 +394,12 @@ function setLanguage(language) {
 
     currentLanguage = language;
 
+    try {
+        localStorage.setItem("lumi-language", language);
+    } catch (error) {
+        // Language switching still works if browser storage is unavailable.
+    }
+
     const isArabic = language === "ar";
 
     document.documentElement.lang = language;
@@ -387,7 +467,7 @@ menuToggle.addEventListener("click", () => {
 
     menuToggle.setAttribute(
         "aria-label",
-        isOpen ? "Close navigation" : "Open navigation"
+        isOpen ? (currentLanguage === "ar" ? "إغلاق القائمة" : "Close navigation") : (currentLanguage === "ar" ? "فتح القائمة" : "Open navigation")
     );
 
 });
@@ -719,4 +799,11 @@ document.getElementById("currentYear").textContent =
 
 /* INITIALIZE */
 
-setLanguage("en");
+let savedLanguage = "en";
+try {
+    const storedLanguage = localStorage.getItem("lumi-language");
+    if (storedLanguage === "ar" || storedLanguage === "en") savedLanguage = storedLanguage;
+} catch (error) {
+    // Use English by default if browser storage is unavailable.
+}
+setLanguage(savedLanguage);

@@ -2,7 +2,7 @@
     "id": "./",
     "name": "LUMI — Choose Kindness",
     "short_name": "LUMI",
-    "description": "A safe space to understand bullying, discover your rights, and build a kinder world.",
+    "description": "A bilingual learning space about bullying awareness, digital safety, respect, and seeking support.",
     "start_url": "./index.html",
     "scope": "./",
     "display": "standalone",
